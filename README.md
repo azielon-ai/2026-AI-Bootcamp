@@ -4,6 +4,12 @@
 
 Students enter their classes, assignments, activities, and important notes. PackPal uses AI to create an organized checklist of what they need to pack, complete, and prepare for the next day.
 
+## 🚀 Try the Live App
+
+👉 **[Launch PackPal AI](https://azielon-2026-packpal.streamlit.app/)**
+
+No installation is required. Open the link on a computer, tablet, or phone and try PackPal.
+
 ## ✨ Features
 
 * 📚 Enter tomorrow's classes
@@ -11,12 +17,12 @@ Students enter their classes, assignments, activities, and important notes. Pack
 * ⚽ Add after-school activities
 * 📌 Add important notes and reminders
 * 🤖 Uses AI to analyze the student's schedule
-* 🎒 Creates a personalized backpack checklist
-* ✅ Organizes items into easy-to-read categories
+* 🎒 Creates a personalized backpack plan
+* ✅ Organizes recommendations into simple categories
 
 ## 🎯 PackPal Results
 
-PackPal organizes recommendations into categories such as:
+PackPal organizes recommendations into:
 
 * **Must Pack**
 * **To Complete**
@@ -28,27 +34,33 @@ PackPal organizes recommendations into categories such as:
 
 * Python
 * Streamlit
-* AI / Large Language Model
-* OpenAI Python Library
+* Ollama Cloud
+* AI / Large Language Models
+* GitHub
 
-## ▶️ Run the App Locally
+## ▶️ Run Locally
 
 Install the required packages:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-Run the Streamlit app:
+Run the app:
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 ## 🌐 Deployment
 
-This application can be deployed using **Streamlit Community Cloud**.
+PackPal AI is deployed using **Streamlit Community Cloud**.
+
+**Live App:**
+https://azielon-2026-packpal.streamlit.app/
 
 ## 👩‍💻 AI Bootcamp Project
 
-PackPal AI was created as part of the **Azielon AI Bootcamp** to demonstrate how Python, Streamlit, prompt engineering, and artificial intelligence can be combined to solve a real-world problem.
+PackPal AI was created as part of the **Azielon AI Bootcamp 2026** to demonstrate how Python, Streamlit, GitHub, prompt engineering, cloud APIs, and artificial intelligence can be combined to solve a real-world problem.
+
+**Build it. Test it. Deploy it. Share it.**
