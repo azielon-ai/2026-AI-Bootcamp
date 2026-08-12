@@ -298,22 +298,27 @@ elif st.session_state.screen == 3:
         checklist = st.session_state.checklist
 
         sections = [
-            ("🎒 Must pack", "must_pack", True),
-            ("✅ To complete", "to_complete", False),
-            ("⚽ Activity items", "activity_items", True),
-            ("🌙 Prepare tonight", "prepare_tonight", True),
-            ("❓ Items to confirm", "items_to_confirm", None),
+            ("🎒 Must pack", "must_pack"),
+            ("✅ To complete", "to_complete"),
+            ("⚽ Activity items", "activity_items"),
+            ("🌙 Prepare tonight", "prepare_tonight"),
+            ("❓ Items to confirm", "items_to_confirm"),
         ]
 
-        for label, key, checkbox in sections:
-            st.markdown(f'<div class="ppl-card"><span class="ppl-tag">{label}</span>', unsafe_allow_html=True)
-            for item in checklist.get(key, []):
-                if checkbox is True:
-                    st.checkbox(item, key=f"{key}-{item}")
-                elif checkbox is False:
-                    st.write("✓", item)
-                else:
+        for label, key in sections:
+            st.markdown(
+                f'<div class="ppl-card"><span class="ppl-tag">{label}</span>',
+                unsafe_allow_html=True
+            )
+
+            items = checklist.get(key, [])
+
+            if items:
+                for item in items:
                     st.write("•", item)
+            else:
+                st.caption("Nothing to add.")
+
             st.markdown('</div>', unsafe_allow_html=True)
 
         with st.expander("📄 View raw JSON"):
